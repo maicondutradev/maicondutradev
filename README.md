@@ -42,8 +42,10 @@ Projetos completos levados do desenvolvimento à publicação em loja:
 
 | Área | Tecnologias |
 | :--- | :--- |
-| **Backend** | `C#` `.NET` `ASP.NET Core` `ASP.NET MVC` `Entity Framework Core` `JWT` |
-| **Dados & Cache** | `PostgreSQL` `SQL Server` `Redis` `SQLite` |
+| **Backend & APIs** | `C# 14` `.NET 10` `ASP.NET Core (Minimal APIs / MVC)` `OpenAPI` `Scalar` `JWT` `Rate Limiting` `MediatR` `FluentValidation` `Polly` |
+| **Dados, Cache & Lock** | `PostgreSQL` `SQL Server` `SQLite` `Entity Framework Core 10` `Dapper` `Redis 7` `HybridCache` `RedLock` |
+| **Mensageria & Observabilidade** | `RabbitMQ` `MassTransit` `OpenTelemetry` `Serilog` `Seq` `Jaeger` |
+| **Testes Automatizados** | `xUnit` `Testcontainers` `FluentAssertions` |
 | **Mobile & Frontend** | `Vue` `Vite` `Capacitor` `JavaScript` `HTML5` `CSS3` `Bootstrap` |
 | **Game Dev** | `Unity` `Blender` `Aseprite` |
-| **Infra, Cloud & Ferramentas** | `Docker` `Git` `GitHub` `AWS` `Azure` `Vercel` `GitHub Pages` `Postman` `Jira` |
+| **Infra, Cloud & Ferramentas** | `Docker` `Git` `GitHub` `AWS` `Azure` `Vercel` `Postman` `Jira` |
