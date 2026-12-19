@@ -1,7 +1,25 @@
 <h1 align="center">Hello World, I'm Maicon Dutra 👨🏻‍💻</h1>
 
 <h3>Sobre mim</h3>
-<p>Olá! Me chamo Maicon e estou no 6º período de Engenharia de Software. Estou em busca de uma oportunidade de estágio na área de backend, suporte ou desenvolvimento de jogos. Tenho experiência em Web com .NET, C#, Entity Framework, ASP.NET MVC, SQL Server, Git, GitHub, Python e Django. Também possuo habilidades em frontend, utilizando Angular, JavaScript, HTML e CSS. Comecei minha jornada na programação em 2020, desenvolvendo jogos no Gamemaker com GML Code e posteriormente indo para Unity com C#, onde estou até hoje. Além disso, atuei como estagiário de suporte de TI durante 9 meses.</p>
+<p>Sou profissional de Tecnologia da Informação, com experiência em suporte técnico e foco em desenvolvimento Backend com .NET e C#. Tenho interesse em arquitetura de software, desenvolvimento de APIs, infraestrutura de TI e construção de soluções tecnológicas.
+
+Na área de desenvolvimento, possuo conhecimentos em C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server, PostgreSQL e Redis. Também venho aprofundando meus estudos em Clean Architecture, Domain-Driven Design (DDD), CQRS, mensageria, testes automatizados e Docker.
+
+Atualmente, estou dedicando meus esforços à construção de projetos de portfólio que exploram desafios do desenvolvimento backend:
+
+- Payment Processing & Financial Ledger: plataforma de processamento de pagamentos com foco em idempotência, integridade financeira e controle de concorrência.
+
+- Multi-Tenant SaaS Platform: arquitetura SaaS voltada ao isolamento de dados, gerenciamento de múltiplos clientes e escalabilidade.
+
+- Event-Driven Order Engine: sistema de processamento de pedidos baseado em arquitetura orientada a eventos, mensageria e orquestração de Sagas.
+
+Também possuo dois anos de experiência como Estagiário de TI na Prefeitura Municipal de Saquarema, onde atuei prestando suporte tecnológico em escolas e eventos do município. Durante esse período, trabalhei com orientação de docentes e discentes no uso de Chromebooks e telas interativas, além de manutenção, instalação de redes de computadores e suporte ao usuário.
+
+Minha trajetória na programação começou em 2020, inicialmente com desenvolvimento de jogos utilizando GameMaker e Unity. Também possuo experiência como desenvolvedor freelancer, prestando serviços para empresas.
+
+Busco novas oportunidades profissionais nas áreas de Desenvolvimento Backend .NET Júnior e Suporte de TI, onde possa aplicar meus conhecimentos, contribuir com a equipe e continuar evoluindo profissionalmente.
+
+Acredito no aprendizado contínuo e procuro desenvolver minhas habilidades técnicas por meio de estudos e projetos práticos, valorizando boas práticas, organização, resolução de problemas e qualidade nas soluções entregues.</p>
 
 # 💻 Tech Stack:
 
@@ -47,11 +65,6 @@
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) 
 ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) 
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-
-
-# 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=maicondutradev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 
 <h1 align="center">Contato</h1>
 
